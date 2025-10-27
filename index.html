@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title> Nhà Xe Thông Minh</title>
+<link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+<div class="khung-chinh">
+    <h1 class="tieu-de">NHÀ XE CỦA THÁI TUẤN</h1>
+
+    <div class="khu-thong-ke">
+        <div class="o-thong-ke">
+            <p class="nhan-thong-ke">Tổng Sức Chứa</p>
+            <p id="tong-suc-chua" class="gia-tri-thong-ke">6</p>
+        </div>
+        <div class="o-thong-ke">
+            <p class="nhan-thong-ke">Chỗ Trống</p>
+            <p id="cho-trong" class="gia-tri-thong-ke mau-xanh">6</p>
+        </div>
+        <div class="o-thong-ke">
+            <p class="nhan-thong-ke">Xe Đã Đỗ</p>
+            <p id="xe-da-do" class="gia-tri-thong-ke mau-do">0</p>
+        </div>
+    </div>
+
+    <h2 class="tieu-muc">Sơ Đồ Nhà Xe</h2>
+    <div id="so-do" class="khu-so-do"></div>
+
+    <div class="khu-nhap-thong-tin">
+        <input id="nhap-the" class="o-nhap" type="text" placeholder="Nhập mã thẻ RFID">
+        <input id="nhap-bien-so" class="o-nhap" type="text" placeholder="Nhập biển số xe">
+
+        <div class="hang-nut">
+            <button id="nut-xe-vao" class="nut nut-vao">Cho Xe Vào</button>
+            <button id="nut-xe-ra" class="nut nut-ra">Cho Xe Ra</button>
+        </div>
+
+        <div id="hop-thong-bao" class="hop-thong-bao"></div>
+    </div>
+</div>
+
+<script src="nhap.js"></script>
+</body>
+</html>

@@ -1,0 +1,144 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eef1f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* --- Khung chính --- */
+.khung-chinh {
+    background-color: rgb(12, 155, 238);
+    width: 800px;
+    padding: 20px 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+/* --- Tiêu đề --- */
+.tieu-de {
+    text-align: center;
+    color: #1a237e;
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* --- Thống kê --- */
+.khu-thong-ke {
+    display: flex;
+    justify-content: space-around;
+    background-color: #e8eaf6;
+    border: 1px solid #c5cae9;
+    border-radius: 8px;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+.o-thong-ke { text-align: center; }
+.nhan-thong-ke { color: #616161; font-size: 14px; }
+.gia-tri-thong-ke { font-size: 22px; font-weight: bold; }
+.mau-xanh { color: green; }
+.mau-do { color: red; }
+
+/* --- Sơ đồ --- */
+.khu-so-do {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 12px;
+    margin-bottom: 20px;
+}
+.o-do {
+    width: 120px;
+    height: 120px;
+    border: 2px dashed #b0bec5;
+    border-radius: 8px;
+    background-color: #fafafa;
+    color: #455a64;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    font-weight: bold;
+    position: relative;
+    cursor: pointer;
+    transition: 0.2s;
+}
+.o-do:hover { background-color: #e3f2fd; }
+.o-do.co-xe {
+    border: 2px solid #1565c0;
+    background-color: #bbdefb;
+}
+.so-o {
+    position: absolute;
+    top: 3px;
+    left: 4px;
+    background-color: rgba(255,255,255,0.7);
+    font-size: 11px;
+    padding: 2px 4px;
+    border-radius: 3px;
+}
+.hinh-xe {
+    width: 100%;
+    height: 60%;
+    object-fit: cover;
+    border-radius: 0 0 6px 6px;
+    opacity: 0.85;
+}
+.bien-so, .ma-the, .gio-vao {
+    font-size: 11px;
+    background-color: white;
+    border-radius: 4px;
+    padding: 1px 4px;
+    margin-top: 2px;
+    z-index: 1;
+}
+
+/* --- Khu nhập --- */
+.khu-nhap-thong-tin {
+    border-top: 1px solid #ccc;
+    padding-top: 15px;
+}
+.o-nhap {
+    width: 100%;
+    padding: 8px;
+    margin: 6px 0;
+    border: 1px solid #bbb;
+    border-radius: 6px;
+    font-size: 14px;
+}
+.hang-nut {
+    display: flex;
+    gap: 10px;
+}
+.nut {
+    flex: 1;
+    padding: 10px;
+    font-size: 16px;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+.nut-vao { background-color: #2e7d32; }
+.nut-vao:hover { background-color: #1b5e20; }
+.nut-ra { background-color: #c62828; }
+.nut-ra:hover { background-color: #8e0000; }
+
+/* --- Thông báo --- */
+.hop-thong-bao {
+    margin-top: 10px;
+    text-align: center;
+    padding: 8px;
+    border-radius: 6px;
+    display: none;
+}
+.thanh-cong { background-color: #d0f8ce; color: #1b5e20; }
+.loi { background-color: #ffcdd2; color: #b71c1c; }
+
+/* Tiêu đề phụ */
+.tieu-muc {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
